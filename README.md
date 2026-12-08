@@ -109,8 +109,7 @@ Travou: Nada ainda
 Próximo passo: Criar Instagram e cardápio digital na quarta
 
 ## Prints
-- Print 1: Planner com 5 bases
-- Print 2: Habilidade 1 respondendo
-- Print 3: Revisão semanal
+![Print Planner](print-planner.png)
+![Print Habilidades](print-habilidades.png)
 
 > Todos os dados são fictícios. Nenhum dado pessoal ou Planner original foi usado.
